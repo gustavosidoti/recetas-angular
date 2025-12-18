@@ -1,0 +1,40 @@
+[
+    {
+      "id": "pasta",
+      "titulo": "Pasta italiana",
+      "categoria": "italiana",
+      "descripcion": "Clásica pasta con salsa de tomate",
+      "ingredientes": [
+        "200 g de pasta",
+        "2 dientes de ajo",
+        "Tomate triturado",
+        "Aceite de oliva",
+        "Sal"
+      ],
+      "preparacion": [
+        "Hervir la pasta",
+        "Sofreír el ajo",
+        "Agregar tomate",
+        "Mezclar con la pasta"
+      ],
+      "video": "https://www.youtube.com/embed/4aZr5hZXP_s"
+    },
+    {
+      "id": "tacos",
+      "titulo": "Tacos mexicanos",
+      "categoria": "mexicana",
+      "descripcion": "Tacos tradicionales",
+      "ingredientes": [
+        "Tortillas",
+        "Carne",
+        "Cebolla",
+        "Cilantro"
+      ],
+      "preparacion": [
+        "Cocinar la carne",
+        "Calentar tortillas",
+        "Montar los tacos"
+      ],
+      "video": "https://www.youtube.com/embed/8Q_9h6VKm9c"
+    }
+  ]

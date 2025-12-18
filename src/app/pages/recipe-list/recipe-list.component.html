@@ -1,0 +1,43 @@
+<h1>🍽️ Recetas Sin Gluten</h1>
+
+<!-- BUSCADOR -->
+<input
+  type="text"
+  placeholder="Buscar receta..."
+  [(ngModel)]="texto"
+  (input)="aplicarFiltros()"
+/>
+
+<!-- FILTROS -->
+<div class="filtros">
+  <button (click)="categoria='todas'; aplicarFiltros()">Todas</button>
+  <button (click)="categoria='masas'; aplicarFiltros()">Masas</button>
+  <button (click)="categoria='mexicana'; aplicarFiltros()">Mexicana</button>
+</div>
+
+<!-- LISTADO -->
+<section class="cards">
+  <article class="card" *ngFor="let r of recetasVisibles">
+    <h3>{{ r.titulo }}</h3>
+    <p>{{ r.descripcion }}</p>
+
+    <button (click)="toggleFavorito(r.id)">
+      {{ esFavorito(r.id) ? '⭐' : '☆' }}
+    </button>
+
+    <a [routerLink]="['/receta', r.id]">Ver receta</a>
+  </article>
+</section>
+
+<!-- PAGINACIÓN -->
+<div class="paginacion">
+  <button (click)="anterior()" [disabled]="pagina === 1">
+    Anterior
+  </button>
+
+  <button
+    (click)="siguiente()"
+    [disabled]="pagina * porPagina >= filtradas.length">
+    Siguiente
+  </button>
+</div>

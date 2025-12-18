@@ -1,0 +1,31 @@
+<a routerLink="/">⬅ Volver</a>
+
+<section *ngIf="receta; else noEncontrada">
+  <h1>{{ receta.titulo }}</h1>
+
+  <h3>Ingredientes</h3>
+  <ul>
+    <li *ngFor="let i of receta.ingredientes">
+      {{ i }}
+    </li>
+  </ul>
+
+  <h3>Preparación</h3>
+  <ol>
+    <li *ngFor="let p of receta.preparacion">
+      {{ p }}
+    </li>
+  </ol>
+
+  <h3>Video</h3>
+  <div class="video">
+    <iframe
+      [src]="receta.video | safeUrl"
+      allowfullscreen>
+    </iframe>
+  </div>
+</section>
+
+<ng-template #noEncontrada>
+  <p>❌ Receta no encontrada</p>
+</ng-template>
